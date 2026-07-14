@@ -11,22 +11,24 @@ public class Testdemodatatype1 {
 	
 	char c;
 	boolean boo;	
-	
+
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Testdemodatatype1 da = new Testdemodatatype1();
 		da.display();
-
+		
 	}
 
 	void display() {
-		System.out.println(b);
-		System.out.println(s);
-		System.out.println(i);		
-		System.out.println(l);
-		System.out.println(f);
-		System.out.println(d);
-		System.out.println(c);
-		System.out.println(boo);
+
+
+//		System.out.println(b);
+//		System.out.println(s);
+//		System.out.println(i);		
+//		System.out.println(l);
+//		System.out.println(f);
+//		System.out.println(d);
+//		System.out.println(c);
+//		System.out.println(boo);
 	}
 }
