@@ -8,7 +8,7 @@ public class Product3 {
 		this("wazee","fatty");
 	}
 	Product3(String name, String model){
-		this("assu","slim",30000);
+		this(name,model,30000);
 	}
 	Product3(String name, String model, double price){
 		 this.name = name;
