@@ -1,11 +1,10 @@
 package com.javaintro;
 
 public class Count {
-	int count = 0;
+	static int count = 0;
 	
 	void total(){
-		Count t = new Count();
-		t.count ++;
+		count ++;
 	}
 	public static void main(String[] args) {
 		Count c1 = new Count();
