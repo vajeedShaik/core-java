@@ -10,7 +10,7 @@ public class Calculator {
 		System.out.print("Enter the second value ");
 		int n2 = sc.nextInt();
 		System.out.print("Enter the operator + or - ");
-		String op = sc.nextLine();
+		String op = sc.next();
 		int res = (op.equals("-"))?(n1-n2):(n1+n2);
 		System.out.println("The computed value is : " + res);
 		
